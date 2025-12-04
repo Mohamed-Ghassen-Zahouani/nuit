@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Résistance Numérique</title>
+    <script src="/_sdk/element_sdk.js"></script>
+    <style>
+        body {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Comic Sans MS', 'Chalkboard SE', cursive, sans-serif;
+            width: 100%;
+            height: 100%;
+        }
+
+        html {
+            height: 100%;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        .page-wrapper {
+            width: 100%;
+            min-height: 100%;
+            background: linear-gradient(135deg, #f4e4c1 0%, #e8d4a8 100%);
+            padding: 3rem 2rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .hero {
+            text-align: center;
+            margin-bottom: 4rem;
+            padding: 3rem 2rem;
+            background: #8B4513;
+            border-radius: 20px;
+            border: 4px solid #5d2f0e;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .hero-title {
+            font-size: 3rem;
+            color: #fff;
+            margin: 0 0 1rem 0;
+            text-shadow: 3px 3px 0 #5d2f0e;
+            font-weight: bold;
+        }
+
+        .hero-subtitle {
+            font-size: 1.5rem;
+            color: #ffd700;
+            margin: 0;
+            text-shadow: 2px 2px 0 #8B4513;
+        }
+
+        .mascot {
+            font-size: 6rem;
+            margin: 1.5rem 0;
+            display: inline-block;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            color: #8B4513;
+            text-align: center;
+            margin: 3rem 0 2rem 0;
+            text-shadow: 2px 2px 0 #d4a574;
+            font-weight: bold;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .card {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 15px;
+            border: 3px solid #8B4513;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+        }
+
+        .card-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .card-title {
+            font-size: 1.5rem;
+            color: #8B4513;
+            margin: 0 0 1rem 0;
+            font-weight: bold;
+        }
+
+        .card-text {
+            font-size: 1rem;
+            color: #333;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .solutions .card {
+            background: #e8f5e8;
+            border-color: #2e7d32;
+        }
+
+        .solutions .card-title {
+            color: #2e7d32;
+        }
+
+        .problems .card {
+            background: #ffe8e8;
+            border-color: #c62828;
+        }
+
+        .problems .card-title {
+            color: #c62828;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+            background: #8B4513;
+            border-radius: 15px;
+            color: #ffd700;
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-shadow: 1px 1px 0 #5d2f0e;
+        }
+
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1.2rem;
+            }
+
+            .mascot {
+                font-size: 4rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+    </style>
+    <style>
+        @view-transition {
+            navigation: auto;
+        }
+    </style>
+    <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+    <script src="https://cdn.tailwindcss.com" type="text/javascript"></script>
+</head>
+
+<body>
+    <div class="page-wrapper">
+        <div class="container">
+            <header class="hero">
+                <div class="mascot">
+                    💪🏻
+                </div>
+                <h1 class="hero-title" id="main-title">Village de la Résistance Numérique</h1>
+                <p class="hero-subtitle" id="subtitle">Résistons ensemble à l'empire des géants tech</p>
+            </header>
+            <main>
+                <section class="problems">
+                    <h2 class="section-title" id="problems-title">⚠️ Les Problématiques de l'Empire Tech</h2>
+                    <div class="cards-grid">
+                        <article class="card"><span class="card-icon">🏛️</span>
+                            <h3 class="card-title">Monopole et Domination</h3>
+                            <p class="card-text">Quelques géants contrôlent nos données, nos communications et notre vie
+                                numérique. Comme l'Empire Romain, ils étendent leur pouvoir partout.</p>
+                        </article>
+                        <article class="card"><span class="card-icon">🔒</span>
+                            <h3 class="card-title">Perte de Vie Privée</h3>
+                            <p class="card-text">Nos données personnelles sont collectées, vendues et utilisées sans
+                                notre contrôle réel. L'empire surveille chaque mouvement.</p>
+                        </article>
+                        <article class="card"><span class="card-icon">⛓️</span>
+                            <h3 class="card-title">Dépendance Forcée</h3>
+                            <p class="card-text">Les systèmes propriétaires nous enferment. Changer devient difficile,
+                                comme être prisonnier de l'empire.</p>
+                        </article>
+                        <article class="card"><span class="card-icon">💰</span>
+                            <h3 class="card-title">Coûts Cachés</h3>
+                            <p class="card-text">Les services "gratuits" nous coûtent en réalité nos données et notre
+                                liberté. Le tribut à l'empire est élevé.</p>
+                        </article>
+                    </div>
+                </section>
+                <section class="solutions">
+                    <h2 class="section-title" id="solutions-title">🛡️ Solutions de Résistance</h2>
+                    <div class="cards-grid">
+                        <article class="card"><span class="card-icon">🌟</span>
+                            <h3 class="card-title">Logiciels Libres</h3>
+                            <p class="card-text">Utilisons Linux, LibreOffice, GIMP et d'autres outils open source.
+                                Notre potion magique pour l'indépendance !</p>
+                        </article>
+                        <article class="card"><span class="card-icon">🔐</span>
+                            <h3 class="card-title">Chiffrement et Sécurité</h3>
+                            <p class="card-text">Signal, ProtonMail, et VPN pour protéger nos communications. Les
+                                Romains ne déchiffreront pas nos messages !</p>
+                        </article>
+                        <article class="card"><span class="card-icon">🏠</span>
+                            <h3 class="card-title">Auto-hébergement</h3>
+                            <p class="card-text">Nextcloud, serveurs personnels, NAS... Gardons nos données chez nous,
+                                dans notre village !</p>
+                        </article>
+                        <article class="card"><span class="card-icon">🤝</span>
+                            <h3 class="card-title">Communauté et Partage</h3>
+                            <p class="card-text">Rejoignons les communautés open source, partageons nos connaissances.
+                                Ensemble, nous sommes plus forts !</p>
+                        </article>
+                        <article class="card"><span class="card-icon">🌐</span>
+                            <h3 class="card-title">Navigateurs Éthiques</h3>
+                            <p class="card-text">Firefox, Brave, DuckDuckGo pour la recherche. Naviguons librement sans
+                                être suivis par l'empire.</p>
+                        </article>
+                        <article class="card"><span class="card-icon">📱</span>
+                            <h3 class="card-title">Alternatives Mobiles</h3>
+                            <p class="card-text">LineageOS, F-Droid, applications respectueuses. Libérons nos appareils
+                                de l'emprise des géants !</p>
+                        </article>
+                    </div>
+                </section>
+            </main>
+            <footer class="footer" id="footer-text">
+                Ils sont fous ces Romains ! Mais nous résistons ! 🗿
+            </footer>
+        </div>
+    </div>
+    <script>
+        const defaultConfig = {
+            background_color: "#f4e4c1",
+            surface_color: "#8B4513",
+            text_color: "#333333",
+            primary_action_color: "#2e7d32",
+            secondary_action_color: "#c62828",
+            font_family: "Comic Sans MS",
+            font_size: 16,
+            main_title: "Village de la Résistance Numérique",
+            subtitle: "Résistons ensemble à l'empire des géants tech",
+            problems_title: "⚠️ Les Problématiques de l'Empire Tech",
+            solutions_title: "🛡️ Solutions de Résistance",
+            footer_text: "Ils sont fous ces Romains ! Mais nous résistons ! 🗿"
+        };
+
+        const config = window.elementSdk?.config || defaultConfig;
+
+        async function onConfigChange(config) {
+            const customFont = config.font_family || defaultConfig.font_family;
+            const baseFontStack = "'Chalkboard SE', cursive, sans-serif";
+            const baseSize = config.font_size || defaultConfig.font_size;
+            const backgroundColor = config.background_color || defaultConfig.background_color;
+            const surfaceColor = config.surface_color || defaultConfig.surface_color;
+            const textColor = config.text_color || defaultConfig.text_color;
+            const primaryColor = config.primary_action_color || defaultConfig.primary_action_color;
+            const secondaryColor = config.secondary_action_color || defaultConfig.secondary_action_color;
+
+            // Update font family
+            document.body.style.fontFamily = `${customFont}, ${baseFontStack}`;
+
+            // Update font sizes
+            document.querySelector('.hero-title').style.fontSize = `${baseSize * 1.875}px`;
+            document.querySelector('.hero-subtitle').style.fontSize = `${baseSize * 0.9375}px`;
+            document.querySelector('.section-title').style.fontSize = `${baseSize * 1.5625}px`;
+            document.querySelectorAll('.card-title').forEach(el => {
+                el.style.fontSize = `${baseSize * 0.9375}px`;
+            });
+            document.querySelectorAll('.card-text').forEach(el => {
+                el.style.fontSize = `${baseSize}px`;
+            });
+            document.querySelector('.footer').style.fontSize = `${baseSize * 0.75}px`;
+
+            // Update colors
+            document.querySelector('.page-wrapper').style.background = `linear-gradient(135deg, ${backgroundColor} 0%, ${backgroundColor}dd 100%)`;
+            document.querySelectorAll('.hero, .footer').forEach(el => {
+                el.style.backgroundColor = surfaceColor;
+            });
+            document.querySelectorAll('.card-text').forEach(el => {
+                el.style.color = textColor;
+            });
+            document.querySelectorAll('.solutions .card').forEach(el => {
+                el.style.borderColor = primaryColor;
+            });
+            document.querySelectorAll('.solutions .card-title').forEach(el => {
+                el.style.color = primaryColor;
+            });
+            document.querySelectorAll('.problems .card').forEach(el => {
+                el.style.borderColor = secondaryColor;
+            });
+            document.querySelectorAll('.problems .card-title').forEach(el => {
+                el.style.color = secondaryColor;
+            });
+
+            // Update text content
+            document.getElementById('main-title').textContent = config.main_title || defaultConfig.main_title;
+            document.getElementById('subtitle').textContent = config.subtitle || defaultConfig.subtitle;
+            document.getElementById('problems-title').textContent = config.problems_title || defaultConfig.problems_title;
+            document.getElementById('solutions-title').textContent = config.solutions_title || defaultConfig.solutions_title;
+            document.getElementById('footer-text').textContent = config.footer_text || defaultConfig.footer_text;
+        }
+
+        function mapToCapabilities(config) {
+            return {
+                recolorables: [
+                    {
+                        get: () => config.background_color || defaultConfig.background_color,
+                        set: (value) => {
+                            config.background_color = value;
+                            window.elementSdk.setConfig({ background_color: value });
+                        }
+                    },
+                    {
+                        get: () => config.surface_color || defaultConfig.surface_color,
+                        set: (value) => {
+                            config.surface_color = value;
+                            window.elementSdk.setConfig({ surface_color: value });
+                        }
+                    },
+                    {
+                        get: () => config.text_color || defaultConfig.text_color,
+                        set: (value) => {
+                            config.text_color = value;
+                            window.elementSdk.setConfig({ text_color: value });
+                        }
+                    },
+                    {
+                        get: () => config.primary_action_color || defaultConfig.primary_action_color,
+                        set: (value) => {
+                            config.primary_action_color = value;
+                            window.elementSdk.setConfig({ primary_action_color: value });
+                        }
+                    },
+                    {
+                        get: () => config.secondary_action_color || defaultConfig.secondary_action_color,
+                        set: (value) => {
+                            config.secondary_action_color = value;
+                            window.elementSdk.setConfig({ secondary_action_color: value });
+                        }
+                    }
+                ],
+                borderables: [],
+                fontEditable: {
+                    get: () => config.font_family || defaultConfig.font_family,
+                    set: (value) => {
+                        config.font_family = value;
+                        window.elementSdk.setConfig({ font_family: value });
+                    }
+                },
+                fontSizeable: {
+                    get: () => config.font_size || defaultConfig.font_size,
+                    set: (value) => {
+                        config.font_size = value;
+                        window.elementSdk.setConfig({ font_size: value });
+                    }
+                }
+            };
+        }
+
+        function mapToEditPanelValues(config) {
+            return new Map([
+                ["main_title", config.main_title || defaultConfig.main_title],
+                ["subtitle", config.subtitle || defaultConfig.subtitle],
+                ["problems_title", config.problems_title || defaultConfig.problems_title],
+                ["solutions_title", config.solutions_title || defaultConfig.solutions_title],
+                ["footer_text", config.footer_text || defaultConfig.footer_text]
+            ]);
+        }
+
+        if (window.elementSdk) {
+            window.elementSdk.init({
+                defaultConfig,
+                onConfigChange,
+                mapToCapabilities,
+                mapToEditPanelValues
+            });
+        }
+
+        // Initialize on load
+        onConfigChange(config);
+    </script>
+    <script>(function () { function c() { var b = a.contentDocument || a.contentWindow.document; if (b) { var d = b.createElement('script'); d.innerHTML = "window.__CF$cv$params={r:'9a8ecb75e61e97b3',t:'MTc2NDg4NzkxNC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);"; b.getElementsByTagName('head')[0].appendChild(d) } } if (document.body) { var a = document.createElement('iframe'); a.height = 1; a.width = 1; a.style.position = 'absolute'; a.style.top = 0; a.style.left = 0; a.style.border = 'none'; a.style.visibility = 'hidden'; document.body.appendChild(a); if ('loading' !== document.readyState) c(); else if (window.addEventListener) document.addEventListener('DOMContentLoaded', c); else { var e = document.onreadystatechange || function () { }; document.onreadystatechange = function (b) { e(b); 'loading' !== document.readyState && (document.onreadystatechange = e, c()) } } } })();</script>
+</body>
+
+</html>
